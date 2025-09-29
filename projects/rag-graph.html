@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG + Knowledge Graph</title>
+<link rel="stylesheet" href="../assets/styles.css">
+<script defer src="../assets/script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <div class="brand"><a class="badge" href="../index.html">← назад</a></div>
+      <div class="flex">
+        <button class="lang-toggle" data-role="lang-toggle">RU/EN</button>
+        <button class="theme-toggle" data-role="theme-toggle">☀︎/☾</button>
+      </div>
+    </nav>
+    <article class="card">
+      <h1 style="margin-top:0">RAG + Knowledge Graph</h1>
+      <p class="note">Требования к данным, проектирование графа, SLA и метрики качества ответов.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Что это</h2>
+          <p>Современная поисковая система на локальной LLM (через Ollama) с обогащением знаний графом. Фокус — требования, схемы данных, измеримость качества и SLA.</p>
+        </div>
+        <div class="card">
+          <h2>Основные пункты</h2>
+          <ul class='list'><li>Сформулированы нефункциональные требования (SLA, latency, recall@k) и критерии качества.</li><li>Проект схемы графа и процедуры обновления индексов/эмбеддингов.</li><li>Интеграция через единый WebSocket-шлюз, маршрутизация по client_id.</li></ul>
+        </div>
+        <div class="card">
+          <h2>Что могут спросить на собеседовании</h2>
+          <ul class='list'><li>Как измеряли качество поиска и ответа?</li><li>Как устроен пайплайн обновлений и мониторинга?</li><li>Как документировали API и контракты обмена?</li></ul>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px">
+        <h2>Артефакты проекта</h2>
+        <ul class="list">
+          <li><a href='../files/diagrams/erd_graph.puml'>ERD</a></li><li><a href='../files/reports/rag_sla.pdf'>SLA/метрики</a></li>
+        </ul>
+      </div>
+    </article>
+    <footer>© 2025 Julia Berezovskaya</footer>
+  </div>
+</body>
+</html>

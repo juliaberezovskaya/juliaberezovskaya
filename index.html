@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Портфолио системного аналитика — Юлия Березовская</title>
+<meta name="description" content="Портфолио системного аналитика. Кейсы, артефакты, навыки, контакты.">
+<meta property="og:title" content="Портфолио системного аналитика — Юлия Березовская">
+<meta property="og:description" content="Кейсы, артефакты, навыки, контакты.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/preview.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/styles.css">
+<script defer src="assets/script.js"></script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Person", "name": "Julia Berezovskaya", "jobTitle": "System Analyst", "url": "https://<your-github-username>.github.io/", "sameAs": ["https://github.com/juliaberezovskaya"]}
+</script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <div class="brand"><span class="badge" data-i18n="brand">Портфолио системного аналитика</span></div>
+      <div class="flex">
+        <button class="lang-toggle" data-role="lang-toggle">RU/EN</button>
+        <button class="theme-toggle" data-role="theme-toggle">☀︎/☾</button>
+      </div>
+    </nav>
+
+    <header class="header">
+      <div class="card hero">
+        <div class="flex" style="align-items:center; gap:14px;">
+          <div class="avatar"></div>
+          <div>
+            <h1 data-i18n="hero_title">Юлия Березовская — системный аналитик</h1>
+            <p class="note" data-i18n="hero_sub">Готова к роли Junior/Junior+ System Analyst. Делаю требования понятными, процессы — прозрачными, решения — измеримыми.</p>
+            <div class="flex" style="margin-top:12px">
+              <a class="button" href="files/Julia_Berezovskaya_CV.pdf" data-i18n="cta_resume">Скачать резюме (PDF)</a>
+              <a class="button secondary" href="mailto:you@example.com?subject=Приглашение на интервью" data-i18n="cta_email">Написать</a>
+            </div>
+          </div>
+        </div>
+        <div class="kpis">
+          <div class="kpi"><div class="n">3</div><div class="t" data-i18n="kpi1">проектов</div></div>
+          <div class="kpi"><div class="n">12</div><div class="t" data-i18n="kpi2">BPMN/диаграмм</div></div>
+          <div class="kpi"><div class="n">5</div><div class="t" data-i18n="kpi3">BRD/SRS</div></div>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="section">
+          <h2 data-i18n="sec_skills">Навыки и инструменты</h2>
+          <p class="note" data-i18n="skills_note">Отмечено то, что пригодится на старте в роли системного аналитика.</p>
+          <ul class="list">
+            <li>Анализ требований (elicitation, приоритизация, трассировка); SRS/BRD/Use Cases.</li>
+            <li>Моделирование: BPMN 2.0, UML (Use Case, Activity, Sequence, Class).</li>
+            <li>Прототипирование: Figma (UI-флоу, wireframes), Miro.</li>
+            <li>Data/интеграции: ER-диаграммы, API спецификации (OpenAPI), JSON/CSV, WebSocket.</li>
+            <li>Тестирование и приемка: UAT чек-листы, критерии готовности/приемки, KPI.</li>
+            <li>Инструменты: Git, GitHub, VS Code, Draw.io, PlantUML, Postman.</li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <section class="section" id="projects">
+      <h2 data-i18n="sec_projects">Ключевые кейсы</h2>
+      <div class="grid">
+        <a class="card project" href="projects/city-car-driving.html">
+          <span class="title">Автономное вождение в City Car Driving (DRL)</span>
+          <span class="note">Архитектура агента, вознаграждение, интеграция C++/Python (shared memory), метрики KPI.</span>
+          <div class="tags">
+            <span class="tag">BRD</span><span class="tag">SRS</span><span class="tag">BPMN</span><span class="tag">UML</span>
+          </div>
+        </a>
+        <a class="card project" href="projects/roblox-forest.html">
+          <span class="title">Roblox: механики охотника и белок</span>
+          <span class="note">Системный взгляд: роли, сценарии, ограничения, диаграммы состояний, UX-потоки.</span>
+          <div class="tags"><span class="tag">Use Cases</span><span class="tag">State</span><span class="tag">UI Flow</span></div>
+        </a>
+        <a class="card project" href="projects/rag-graph.html">
+          <span class="title">RAG + Knowledge Graph</span>
+          <span class="note">Требования к данным, схема графа, интеграция, SLA поиска, метрики качества.</span>
+          <div class="tags"><span class="tag">API</span><span class="tag">ERD</span><span class="tag">SLA</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="sec_artifacts">Артефакты</h2>
+      <p class="note" data-i18n="artifacts_note">Набор шаблонов и реальных артефактов из учебных и pet-проектов.</p>
+      <div class="grid">
+        <div class="card">
+          <b>Шаблоны</b>
+          <ul class="list">
+            <li><a href="files/templates/BRD_template.docx">BRD (DOCX)</a></li>
+            <li><a href="files/templates/SRS_template.docx">SRS (DOCX)</a></li>
+            <li><a href="files/templates/UAT_checklist.xlsx">UAT чек-лист (XLSX)</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <b>Диаграммы</b>
+          <ul class="list">
+            <li><a href="files/diagrams/bpmn_main.bpmn">BPMN 2.0</a></li>
+            <li><a href="files/diagrams/uc_main.puml">Use Case (PlantUML)</a></li>
+            <li><a href="files/diagrams/sequence_main.puml">Sequence (PlantUML)</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <b>KPI и отчётность</b>
+          <ul class="list">
+            <li><a href="files/reports/kpi_overview.pdf">KPI-отчёт</a></li>
+            <li><a href="files/reports/test_report.pdf">Отчёт приёмочного тестирования</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 data-i18n="sec_contacts">Контакты</h2>
+      <p class="note" data-i18n="contact_note">Открыта к стажировке и junior-ролям. Новосибирск / удалённо.</p>
+      <div class="card">
+        <table>
+          <tr><th>E-mail</th><td><a href="mailto:you@example.com">you@example.com</a></td></tr>
+          <tr><th>GitHub</th><td><a href="https://github.com/juliaberezovskaya">github.com/juliaberezovskaya</a></td></tr>
+          <tr><th>LinkedIn</th><td><a href="#">—</a></td></tr>
+        </table>
+      </div>
+    </section>
+
+    <footer>© 2025-09-29 Julia Berezovskaya. Сделано на GitHub Pages.</footer>
+  </div>
+</body>
+</html>

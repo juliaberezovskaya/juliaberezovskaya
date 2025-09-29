@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Автономное вождение в City Car Driving (DRL)</title>
+<link rel="stylesheet" href="../assets/styles.css">
+<script defer src="../assets/script.js"></script>
+</head>
+<body>
+  <div class="container">
+    <nav class="nav">
+      <div class="brand"><a class="badge" href="../index.html">← назад</a></div>
+      <div class="flex">
+        <button class="lang-toggle" data-role="lang-toggle">RU/EN</button>
+        <button class="theme-toggle" data-role="theme-toggle">☀︎/☾</button>
+      </div>
+    </nav>
+    <article class="card">
+      <h1 style="margin-top:0">Автономное вождение в City Car Driving (DRL)</h1>
+      <p class="note">Системный уровень: постановка задачи, архитектура агента, вознаграждение, KPI, отчётность.</p>
+
+      <div class="grid">
+        <div class="card">
+          <h2>Что это</h2>
+          <p>Учебно-исследовательский проект: автономное управление автомобилем в симуляторе City Car Driving с использованием методов глубокого обучения с подкреплением (PPO/SAC). Важный акцент — системные требования, метрики качества и интеграция Python ↔ C++ через общую память.</p>
+        </div>
+        <div class="card">
+          <h2>Основные пункты</h2>
+          <ul class='list'><li>Определила бизнес-результаты (BR-1, BR-2), критерии успешности проезда/прогона, KPI и причины терминаций.</li><li>Спроектировала архитектуру двухуровневого агента; описала входы/выходы, частоты обновления, контракты интеграции.</li><li>Реализовала функцию вознаграждения с компонентами безопасности, плавности и соблюдения ПДД; унифицировала единицы измерений.</li><li>Собрала и оформила артефакты: BRD, SRS, BPMN, UML, отчёты KPI/UAT.</li></ul>
+        </div>
+        <div class="card">
+          <h2>Что могут спросить на собеседовании</h2>
+          <ul class='list'><li>Как выбирались KPI и почему они коррелируют с качеством вождения?</li><li>Как организована двусторонняя интеграция Python/C++ и почему выбрана shared memory?</li><li>Как устроена функция вознаграждения и как её калибровали?</li><li>Как обеспечили трассировку требований до метрик и тестов?</li></ul>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top:16px">
+        <h2>Артефакты проекта</h2>
+        <ul class="list">
+          <li><a href='../files/reports/kpi_overview.pdf'>KPI-отчёт</a></li><li><a href='../files/diagrams/bpmn_main.bpmn'>BPMN</a></li><li><a href='../files/diagrams/uc_main.puml'>Use Case</a></li><li><a href='../files/diagrams/sequence_main.puml'>Sequence</a></li>
+        </ul>
+      </div>
+    </article>
+    <footer>© 2025 Julia Berezovskaya</footer>
+  </div>
+</body>
+</html>

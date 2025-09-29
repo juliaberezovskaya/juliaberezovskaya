@@ -1,0 +1,1 @@
+Put your artifacts here (PDF/DOCX/XLSX/PUML/BPMN).
